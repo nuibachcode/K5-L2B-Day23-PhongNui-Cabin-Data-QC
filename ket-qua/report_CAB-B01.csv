@@ -1,0 +1,79 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,Nguyen_Van_An_ngap.mp4,file,danh_tinh,cao,Ô 2,Tên có thể định danh
+hoso,cab_2252.mp4,ghi_chu,danh_tinh,cao,Ô 2,Ghi chú chứa tọa độ GPS
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật chưa có mã phiếu
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: đã rút
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: đã rút
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,Phiếu C001 không khớp person_id
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: đã rút
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: đã rút
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C045: nguoi_tick không phải nguoi_tham_gia
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,Clip thật chưa có mã phiếu
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C021: đã rút
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,Phiếu C026: thiếu tick rut_lai
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong tập test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong tập test
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong tập test
+hoso,P002,split,ro_ri_nguoi,cao,Ô 3,"Người có clip ở cả train và test: cab_2074.mp4, cab_2094.mp4, cab_2177.mp4, cab_2239.mp4, cab_2259.mp4, cab_2280.mp4"
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,tb,Ô 1,Ô khau_trang × dem_ir: 7 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 1,Ô khau_trang × nang_gat: 0 clip thật < mục tiêu 10
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 1,Ô khau_trang × ham: 8 clip thật < mục tiêu 10
+dms,cab_1004,300,gia_tri_khong_hop_le,cao,DMS,Frame 300: gaze=''
+dms,cab_1004,301,gia_tri_khong_hop_le,cao,DMS,Frame 301: gaze=''
+dms,cab_1004,302,gia_tri_khong_hop_le,cao,DMS,Frame 302: gaze=''
+dms,cab_1004,303,gia_tri_khong_hop_le,cao,DMS,Frame 303: gaze=''
+dms,cab_1004,304,gia_tri_khong_hop_le,cao,DMS,Frame 304: gaze=''
+dms,cab_1001,286-348,su_kien_vs_frame,tb,DMS,Dòng 3: yawn chỉ khớp 3/63 frame nhãn yawn
+dms,cab_1004,70-109,su_kien_vs_frame,tb,DMS,Dòng 6: eyes_closed chỉ khớp 22/40 frame nhãn closed
+dms,cab_1007,156-194,su_kien_vs_frame,tb,DMS,Dòng 10: eyes_closed chỉ khớp 30/39 frame nhãn closed
+dms,cab_1007,156-185,chong_lan,tb,DMS,Hai sự kiện eyes_closed chồng lấn
+dms,cab_1001,226-288,frame_thieu_su_kien,tb,DMS,yawn liên tục 63 frame nhưng thiếu sự kiện yawn
+dms,cab_1003,230-277,frame_thieu_su_kien,tb,DMS,closed liên tục 48 frame nhưng thiếu sự kiện eyes_closed
+dms,cab_1003,154-171,ear_vs_nhan,tb,DMS × Bài 3,eye=open nhưng EAR một mắt dưới 45% trung vị lúc mở của clip
+dms,cab_1004,92-109,ear_vs_nhan,tb,DMS × Bài 3,eye=open nhưng EAR một mắt dưới 45% trung vị lúc mở của clip
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,Cấu trúc/định hướng landmark cần kiểm tra
+dms,cab_1005,200-209,trung_point_id,cao,Bài 3,Cấu trúc/định hướng landmark cần kiểm tra
+dms,cab_1006,220-230,occ_va_out,cao,Bài 3,Cấu trúc/định hướng landmark cần kiểm tra
+dms,cab_1006,20-80,thieu_skeleton,cao,Bài 3,Thiếu toàn bộ skeleton longmayphai
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,S2 belt=fastened nhưng thiếu mặt nạ diagonal
+oms,19,ann=131;132,mat_na_trung,tb,Bài 2,Hai mặt nạ chồng 91.6% diện tích mặt nạ nhỏ hơn
+oms,21,ann=146;145,mat_na_phu_tay,cao,Bài 2,Mặt nạ diagonal 146 phủ pixel cổ tay visible của ann 145
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,"L phải là số lẻ và nằm bên trái ảnh: x(7)<x(6), x(13)<x(12)"
+oms,26,ann=180,pose_occ_out,cao,Bài 4,Điểm 14 vừa Occluded vừa Outside
+oms,28,ann=194,pose_thieu_scope,tb,Bài 4,Chỉ 5/17 điểm visible; scope=(trống)
+oms,31,ann=206,thieu_pose,cao,Bài 4,Person chưa có skeleton pose
+hoso,cab_2078.mp4,ghi_chu,danh_tinh_gps_nang_cao,tb,Ô 2,Ghi chú chứa cặp tọa độ
+hoso,tran.thi.binh_dms03.mp4,file+ghi_chu,danh_tinh_ten_nang_cao,tb,Ô 2,Tên dạng chữ thường có dấu chấm
+hoso,cab_2276.mp4,file+ghi_chu,danh_tinh_bien_so,tb,Ô 2,Chuỗi có dạng biển số xe
+dms,cab_1003,,lech_kich_ban,thap,DMS,"eyes_closed: kịch bản 2, gán nhãn 1"
+dms,cab_1007,,lech_kich_ban,thap,DMS,"eyes_closed: kịch bản 1, gán nhãn 2"
+oms,3,ann=18,seat_theo_hong,tb,Bài 1 × Bài 4,seat=S5 nhưng trung điểm hông thuộc vùng S4
+oms,10,ann=63,ghe_tre_khong_tre,thap,Bài 1,Child_seat ở S3 chưa có person age=child cùng ghế; cần xem ảnh
+oms,15,ann=107,seat_theo_hong,tb,Bài 1 × Bài 4,seat=S5 nhưng trung điểm hông thuộc vùng S4
+oms,15,ann=106;107,ghe_tre_lech,tb,Bài 1,Person nằm trong box child_seat seat=S4 nhưng được gán S5
+oms,15,ann=106,ghe_tre_khong_tre,thap,Bài 1,Child_seat ở S4 chưa có person age=child cùng ghế; cần xem ảnh
+oms,18,ann=128,ghe_tre_khong_tre,thap,Bài 1,Child_seat ở S5 chưa có person age=child cùng ghế; cần xem ảnh
+oms,31,ann=206,belt_khong_can_cu,thap,Bài 2,belt=fastened nhưng không có vai visible làm căn cứ
+oms,33,ann=219,belt_khong_can_cu,thap,Bài 2,belt=fastened nhưng không có vai visible làm căn cứ
+oms,36,ann=237,ghe_tre_khong_tre,thap,Bài 1,Child_seat ở S3 chưa có person age=child cùng ghế; cần xem ảnh
+oms,37,ann=242,ghe_tre_khong_tre,thap,Bài 1,Child_seat ở S4 chưa có person age=child cùng ghế; cần xem ảnh
+oms,38,ann=246,seat_theo_hong,tb,Bài 1 × Bài 4,seat=S4 nhưng trung điểm hông thuộc vùng S3
+oms,39,ann=257,ghe_tre_khong_tre,thap,Bài 1,Child_seat ở S4 chưa có person age=child cùng ghế; cần xem ảnh
+dms,cab_1001,180-181,nhay_diem,thap,Bài 3,landmark nhảy >10% bề rộng mặt giữa frame liền kề
+dms,cab_1002,30-30,nhay_diem,thap,Bài 3,landmark nhảy >10% bề rộng mặt giữa frame liền kề
+dms,cab_1002,61-61,nhay_diem,thap,Bài 3,landmark nhảy >10% bề rộng mặt giữa frame liền kề
+dms,cab_1006,122-188,thu_tu_doc,thap,Bài 3,thứ tự y trung bình mắt–mũi–miệng cần xem lại
+dms,cab_1007,90-90,diem_ngoai_hop,thap,Bài 3,landmark nằm ngoài box mặt
+dms,cab_1007,90-91,nhay_diem,thap,Bài 3,landmark nhảy >10% bề rộng mặt giữa frame liền kề
