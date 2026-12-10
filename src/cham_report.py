@@ -3,6 +3,7 @@
 import argparse
 import csv
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -253,6 +254,9 @@ def doi_chieu_report(tai_tao, da_nop):
 
 
 def main():
+    # The checker prints Vietnamese labels; use UTF-8 instead of the Windows legacy code page.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report")
     parser.add_argument("dap_an")

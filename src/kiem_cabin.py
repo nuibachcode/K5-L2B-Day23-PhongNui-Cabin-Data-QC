@@ -590,7 +590,8 @@ def main():
         w = csv.DictWriter(f, fieldnames=["phan", "doi_tuong", "vi_tri", "quy_tac", "muc", "bai", "chi_tiet"])
         w.writeheader(); w.writerows(FLAGS)
     c = Counter((x["phan"], x["quy_tac"]) for x in FLAGS)
-    print(f"{len(FLAGS)} cờ -> {a.out}")
+    # Keep the console summary ASCII-safe on Windows terminals using legacy code pages.
+    print(f"{len(FLAGS)} flags -> {a.out}")
     for (p, q), n in sorted(c.items()):
         print(f"  {p:5s} {q:22s} {n}")
 
