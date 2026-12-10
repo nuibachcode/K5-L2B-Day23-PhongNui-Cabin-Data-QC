@@ -6,6 +6,8 @@ Người lập: Nhóm PhongNui · Ngày: 2026-12-09 · Guideline: Day21-DMS Gán
 
 Report được tái tạo bằng `python src/kiem_cabin.py lo/CAB-B01 --out ket-qua/report_CAB-B01.csv` từ phiên bản checker trong fork.
 
+Kiểm tra ngày 10/12/2026: trên lô luyện CAB-L01, checker sinh 48 cờ. Grader khớp 26/26 lỗi bắt buộc (precision 100%, recall 100%); phần nâng cao có precision 41,7%, recall 100% (5/5). Trên CAB-B01, report chạy lại khớp từng dòng với CSV đã lưu. CAB-B01 không có đáp án để tính recall.
+
 | Phần | Số mục quét | Số cờ | Cờ mức cao |
 |---|---|---:|---:|
 | Hồ sơ | 354 manifest + 110 người + 56 phiếu + 354 dòng chia tập + 11 kịch bản + 15 ô ma trận | 29 | 23 |

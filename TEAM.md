@@ -1,8 +1,8 @@
 # Nhóm PhongNui · Day 23 Cabin Data QC
 
 - Tên nhóm: PhongNui
-- Level/lớp: Chưa cung cấp
-- URL fork public: Chưa tạo/cung cấp
+- Level/lớp: K5-L2B
+- URL fork public: https://github.com/nuibachcode/K5-L2B-Day23-PhongNui-Cabin-Data-QC
 
 | MSSV | Họ và tên | Phần việc | Người kiểm chéo |
 | --- | --- | --- | --- |
